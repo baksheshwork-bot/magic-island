@@ -7,7 +7,13 @@ clipboard history, sound, system monitor and more. English or Arabic.
 
 ## Download
 
-Get **`MagicIsland-win-Setup.exe`** from the [latest release](../../releases/latest) and run it.
+<p align="center">
+  <a href="https://github.com/baksheshwork-bot/magic-island/releases/latest/download/MagicIsland-win-Setup.exe">
+    <img src="https://img.shields.io/badge/Download%20for%20Windows-Magic%20Island-0A84FF?style=for-the-badge&logo=windows&logoColor=white" alt="Download Magic Island for Windows">
+  </a>
+</p>
+
+Click the button above (or get **`MagicIsland-win-Setup.exe`** from the [latest release](../../releases/latest)) and run it.
 
 - No admin rights needed; it installs for your Windows user and starts with Windows (turn that off from the
   tray icon).
